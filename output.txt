@@ -1,0 +1,23 @@
+LIBRARY ITEM DEMO
+-----------------
+Alice borrowed: Book: Python 101 by A. Rao (ID 1)
+Could not borrow: "Python 101" is already borrowed.
+Bob borrowed: Magazine: Tech Today, Issue 12 (ID 2)
+Borrow limit message: Bob has reached the borrowing limit of 1 item(s).
+Return message: Alice has not borrowed "Learning Python".
+Alice's borrowed items: ['Python 101', 'Tech Today', 'Learning Python']
+
+LATE FEES FOR 3 DAYS
+Book: Python 101 by A. Rao (ID 1) -> late fee: Rs 6
+Magazine: Tech Today, Issue 12 (ID 2) -> late fee: Rs 3
+DVD: Learning Python, 120 minutes (ID 3) -> late fee: Rs 15
+Alice returned Python 101; late fee: Rs 6
+Alice returned Tech Today; late fee: Rs 3
+Alice returned Learning Python; late fee: Rs 15
+
+ENCAPSULATION
+Private availability cannot be accessed directly: AttributeError
+Book availability using is_available(): True
+Alice's borrowed items after returns: []
+
+Total items created: 3
